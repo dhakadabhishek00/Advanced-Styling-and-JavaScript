@@ -1,0 +1,120 @@
+
+body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 20px;
+      
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    .quiz-container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .question {
+      margin-bottom: 20px;
+      padding: 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .question h3 {
+      margin: 0 0 10px;
+      color: #444;
+    }
+
+    .options {
+      list-style: none;
+      padding: 0;
+    }
+
+    .options li {
+      margin: 8px 0;
+    }
+
+    .options input[type="radio"] {
+      margin-right: 8px;
+      accent-color: #0078d7; /* Windows blue */
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: #0078d7;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      margin: 2px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #005fa3;
+    }
+
+    #result {
+      margin-top: 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #0078d7;
+    }
+
+.container{
+         display: flex;
+         justify-content: center;
+}    
+
+@media (max-width: 600px) {
+  body {
+    background-color: #f4f4f4;
+  }
+}
+
+
+#joke {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 10px;
+  background: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#joke .joke-item {
+  background: #fff;
+  margin: 12px 0;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 5px solid #0078d7; /* accent color */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+#joke .joke-item:hover {
+  transform: translateY(-2px);
+}
+
+#joke .setup {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+#joke .punchline {
+  color: #555;
+  font-style: italic;
+}
